@@ -3,6 +3,8 @@ I will work in GCP.
 
 `
 sudo apt update
+`
 
+`
 sudo apt install git vim build-essential tmux htop
 `
